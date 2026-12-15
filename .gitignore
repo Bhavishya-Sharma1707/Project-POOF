@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.mp4
+*.avi
+.DS_Store
+Thumbs.db
